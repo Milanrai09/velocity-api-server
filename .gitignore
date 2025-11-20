@@ -1,0 +1,61 @@
+# Node modules
+node_modules/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.log
+
+# Runtime files
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Debug files
+.DS_Store
+.idea/
+.vscode/
+*.sublime*
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Optional REPL history
+.node_repl_history
+
+# Build output (if you have dist folder)
+dist/
+build/
+
+# Coverage reports
+coverage/
+
+# Temporary files
+tmp/
+temp/
+
+# TypeScript output (if using TS)
+*.tsbuildinfo
+
+# PM2 logs and dumps
+.pmlogs
+.pm2/logs
+.pm2/pids
+
+# Docker
+*.tar
+
+# macOS files
+.DS_Store
